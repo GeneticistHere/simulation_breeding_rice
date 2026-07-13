@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite the original paper (below) and, optionally, this repository."
+title: "Reproduction of Viana et al. (2026): Speed Breeding + Genomic Selection stochastic simulation in rice"
+authors:
+  - family-names: "Ullah"
+    given-names: "Sana"
+repository-code: "https://github.com/<your-username>/simulation_breeding_rice"
+license: MIT
+type: software
+references:
+  - type: article
+    title: "Using Stochastic Simulations to Shed Light on How to Deploy Speed Breeding and Genomic Selection in Self-Pollinated Recurrent Breeding Programs"
+    authors:
+      - family-names: "Viana"
+        given-names: "Jesimiel da Silva"
+      - family-names: "DoVale"
+        given-names: "Julio Cesar"
+      - family-names: "Fritsche-Neto"
+        given-names: "Roberto"
+    journal: "Plant Breeding"
+    volume: 145
+    start: 625
+    end: 636
+    year: 2026
+    doi: "10.1111/pbr.70068"
+    license: CC-BY-4.0

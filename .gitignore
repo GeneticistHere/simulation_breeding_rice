@@ -1,0 +1,22 @@
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+
+# --- Authors' original materials: NOT redistributed. We cite them instead. ---
+# (Their script is available from the paper's Data Availability statement.)
+docs/original_script/
+
+# --- Personal / not for the public repo ---
+LINKEDIN_POST.md
+
+# --- Optional: uncomment to keep large/regenerable artifacts out of git ---
+# R/output_rice_all.txt      # 1.4 MB simulation output (regenerable)
+# R/GS.accuracies.txt
+
+# stray sandbox test file (create-only mount)
+.__writetest__
